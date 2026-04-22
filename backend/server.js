@@ -15,7 +15,7 @@ app.use(express.json());
 
 // Rotte
 app.use('/api/movies', moviesRouter);
-
+app.use('/img', express.static('public/img'))
 // Gestione Errori
 app.use(notFound);
 app.use(errorHandler);
