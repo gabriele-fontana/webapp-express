@@ -44,7 +44,9 @@ Curare l’aspetto estetico della vostra applicazione
     - main.jsx
 
 ## workflow
+
 - inizializzazione progetto con Vite e dipendenze
 - creazione struttura cartelle e file
 - implementazione MainLayout e Navbar
 - implementazione HomePage e MovieDetailPage
+- implementazione immagini per la pagina di dettaglio
